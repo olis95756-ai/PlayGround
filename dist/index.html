@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#101a20" />
+    <title>NACHOS PUESTROS — Barrio del Sol</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-COKZfFqT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-UZEnRazl.css">
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="hud">
+      <header class="topbar"><div class="brand"><span class="brand-mark">NP</span><span>NACHOS<br><b>PUESTROS</b></span></div><div class="location"><span class="live-dot"></span><span id="district">BARRIO DEL SOL</span><small>CDMX · MÉXICO</small></div><div class="clock"><span id="weather-icon">☀</span><span id="clock">08:24</span><small id="weather-label">CLEAR SKIES</small></div></header>
+      <section class="mission-card"><div class="eyebrow"><span class="mission-pin">✦</span> CURRENT MISSION</div><h1 id="mission-title">A fresh start</h1><p id="mission-copy">Talk to Doña Lupita at the corner stand.</p><div class="mission-progress"><i></i></div><small id="mission-step">YOUR FIRST DAY IN THE BARRIO</small></section>
+      <div class="bottom-left"><div class="status-card"><div class="stat-row"><span>ENERGY</span><b id="energy-num">86%</b></div><div class="meter"><i id="energy-bar"></i></div><div class="stat-row hunger-label"><span>HUNGER</span><b id="hunger-num">28%</b></div><div class="meter hunger-meter"><i id="hunger-bar"></i></div><div class="cash-line"><span>₱</span><b id="cash">240</b><small>MEX PESOS</small></div></div><div class="interaction" id="interaction"><span class="key">E</span><span id="interaction-text">Talk to Lupita</span></div></div>
+      <div class="bottom-right"><div class="minimap"><canvas id="map" width="150" height="150"></canvas><span class="map-player"></span><div class="map-label">BARRIO DEL SOL</div></div><div class="controls-hint"><span>WASD</span> MOVE <i>·</i> <span>SHIFT</span> RUN <i>·</i> <span>E</span> INTERACT <i>·</i> <span>F</span> DRIVE</div></div>
+      <div id="toast" class="toast"></div>
+      <div id="dialogue" class="dialogue"><div class="speaker"><span class="speaker-avatar">L</span><div><b>DOÑA LUPITA</b><small>TIENDA DE LA ESQUINA</small></div></div><p id="dialogue-text"></p><button id="dialogue-next">CONTINUE <span>↗</span></button></div>
+      <div class="crosshair"></div>
+      <div id="start-screen" class="start-screen"><div class="start-backdrop"></div><div class="start-copy"><div class="start-eyebrow"><span>AN OPEN-WORLD ADVENTURE</span><i></i><span>CDMX, MÉXICO</span></div><div class="title-wrap"><div class="title-stamp">UN DÍA<br>EN EL BARRIO</div><h1>NACHOS<br><em>PUESTROS</em></h1></div><p class="start-description">A new day is waiting in the heart of the city.<br>Find your people. Make it your own.</p><button id="play-button">STEP INTO THE BARRIO <span>↗</span></button><div class="start-foot"><span>WASD TO WALK</span><span>·</span><span>E TO INTERACT</span><span>·</span><span>F TO DRIVE</span></div></div><div class="start-art"><div class="sun-disc"></div><div class="start-city"></div><div class="start-person"></div><div class="art-caption">01 — BARRIO DEL SOL<br>CIUDAD DE MÉXICO</div></div></div>
+    </div>
+  </body>
+</html>
