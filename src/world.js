@@ -74,7 +74,7 @@ export function buildWorld(scene){
  for(const x of [-7.35,7.35]){box(scene,[x,.04,0],[1.7,.32,170],sidewalk,.08);for(let z=-82;z<85;z+=17)box(scene,[x-Math.sign(x)*.82,.1,z],[.18,.18,16],curb,.03);}
  for(const z of [-41,-31,31,41])for(let i=-5;i<=5;i++)box(scene,[i*1.15,.015,z],[.67,.04,1.1],mat('#d6d3c5'));
  // lane markers are road paint, not grid-like decoration
- for(const z=-80;z<85;z+=8){box(scene,[-2.65,-.005,z],[.12,.025,3.8],mat('#d2c7a6'));box(scene,[2.65,-.005,z],[.12,.025,3.8],mat('#d2c7a6'));}
+ for(let z=-80;z<85;z+=8){box(scene,[-2.65,-.005,z],[.12,.025,3.8],mat('#d2c7a6'));box(scene,[2.65,-.005,z],[.12,.025,3.8],mat('#d2c7a6'));}
  // buildings in varied blocks with street-facing shop fronts
  const shopTypes=['market','home','home','restaurant','home','home','market'];
  for(const side of [-1,1])for(let row=0;row<8;row++){
